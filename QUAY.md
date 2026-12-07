@@ -1,15 +1,23 @@
-# zizmor
+# zizmor container images
 
-[zizmor](https://github.com/woodruffw/zizmor) packaged as a multi-arch Docker image.
+[zizmor](https://github.com/woodruffw/zizmor), the static analysis tool for GitHub Actions workflows, packaged as a multi-arch container image. Built from source on Alpine, and rebuilt for every upstream release.
 
 Source: [github.com/its-me/image.zizmor](https://github.com/its-me/image.zizmor)
+
+## Usage
+
+```
+docker run --rm -v "$PWD:/work" -w /work quay.io/itsme/zizmor:latest .
+```
+
+To run it in GitHub Actions, use [its-me/action.zizmor](https://github.com/its-me/action.zizmor), which runs zizmor from this image.
 
 ## Tags
 
 | Tag | Description |
-|---|---|
+|-----|-------------|
 | `latest` | Latest zizmor release |
-| `X.Y.Z` | Specific zizmor version |
+| `<version>` | Specific zizmor release (e.g. `1.33.1`) |
 
 ## Platforms
 
@@ -17,13 +25,11 @@ Source: [github.com/its-me/image.zizmor](https://github.com/its-me/image.zizmor)
 
 ## Registries
 
-- [GitHub Container Registry](https://ghcr.io/its-me/zizmor)
-- [Docker Hub](https://hub.docker.com/r/1tsme/zizmor)
-- [Quay.io](https://quay.io/repository/itsme/zizmor)
-
-## GitHub Action
-
-[its-me/action.zizmor](https://github.com/its-me/action.zizmor) is a GitHub Action that runs zizmor using this image.
+| Registry | Image |
+|----------|-------|
+| GitHub Container Registry | [`ghcr.io/its-me/zizmor`](https://ghcr.io/its-me/zizmor) |
+| Docker Hub | [`1tsme/zizmor`](https://hub.docker.com/r/1tsme/zizmor) |
+| Quay.io | [`quay.io/itsme/zizmor`](https://quay.io/repository/itsme/zizmor) |
 
 ## License
 
